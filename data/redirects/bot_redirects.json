@@ -1,0 +1,14 @@
+[
+  {
+    "from_bot": "megreat_help_bot",
+    "button_key": "karta_cukr",
+    "target_bot": "karta_cukr_bot",
+    "telegram_url": "https://t.me/PUT_KARTA_CUKR_BOT_USERNAME"
+  },
+  {
+    "from_bot": "karta_cukr_bot",
+    "button_key": "megreat_help",
+    "target_bot": "megreat_help_bot",
+    "telegram_url": "https://t.me/PUT_MEGREAT_HELP_BOT_USERNAME"
+  }
+]

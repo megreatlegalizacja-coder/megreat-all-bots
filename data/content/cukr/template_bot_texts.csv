@@ -1,0 +1,11 @@
+key,pl,ua,notes
+main_welcome,"<b>🇺🇦 Karta CUKR</b>
+Wybierz sekcję kursu.","<b>🇺🇦 Картка CUKR</b>
+Оберіть розділ курсу.",Main menu
+section_about,<b>📘 O CUKR</b>,<b>📘 Про CUKR</b>,Add intro MOS screenshot
+section_requirements,<b>📋 Wymagania</b>,<b>📋 Вимоги</b>,Add PESEL UKR screenshot
+section_documents,<b>📄 Dokumenty</b>,<b>📄 Документи</b>,Add PDF examples
+section_photo,<b>📸 Zdjęcie do wniosku</b>,<b>📸 Фото до заяви</b>,Add photo examples
+section_scans,<b>📄 Skanowanie dokumentów</b>,<b>📄 Сканування документів</b>,Add iOS/Android screenshots
+section_payments,<b>💳 Opłaty</b>,<b>💳 Оплати</b>,Add payment PDF examples
+section_mos,<b>🖥️ MOS krok po kroku</b>,<b>🖥️ MOS покроково</b>,Add MOS screenshots

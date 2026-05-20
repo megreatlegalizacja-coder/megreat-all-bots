@@ -1,0 +1,9 @@
+menu_id,title_key,notes
+main,main_welcome,Main menu
+about,section_about,Add intro video
+requirements,section_requirements,Add PESEL/PZ screenshots
+documents,section_documents,Add PDF screenshots
+photo,section_photo,Add photo examples
+scans,section_scans,Add scan app screenshots
+payments,section_payments,Connect payments
+mos,section_mos,Add MOS screenshots

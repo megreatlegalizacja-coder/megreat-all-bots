@@ -1,0 +1,24 @@
+{
+  "project": "MeGreat bots shared data repository",
+  "language_default": "pl",
+  "languages": [
+    "pl",
+    "ua"
+  ],
+  "bots": {
+    "megreat_help_bot": {
+      "env_token_name": "MEGREAT_HELP_BOT_TOKEN",
+      "start_menu": "main",
+      "redirects_to": [
+        "karta_cukr_bot"
+      ]
+    },
+    "karta_cukr_bot": {
+      "env_token_name": "KARTA_CUKR_BOT_TOKEN",
+      "start_menu": "main",
+      "content_namespace": "cukr",
+      "uses_payments": true,
+      "payment_profile": "cukr"
+    }
+  }
+}

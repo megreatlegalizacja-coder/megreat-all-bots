@@ -1,0 +1,10 @@
+payment_type_id,label_ua,label_pl,category,default_amount_pln,account_type,requires_full_name,requires_birth_date,requires_citizenship,requires_attorney_name,bot_button_order,is_active,notes
+pobyt_czasowy_praca,Дозвіл на часове перебування і працю,Zezwolenie na pobyt czasowy i pracę,opłata skarbowa,440.0,skarbowa,True,True,False,False,10.0,True
+pobyt_czasowy,Дозвіл на часове перебування (не праця),Zezwolenie na pobyt czasowy,opłata skarbowa,340.0,skarbowa,True,True,False,False,20.0,True
+rezydent_ue,Дозвіл на перебування резидента довготермінового ЄС,Zezwolenie na pobyt rezydenta długoterminowego UE,opłata skarbowa,640.0,skarbowa,True,True,False,False,30.0,True
+pobyt_staly,Дозвіл на стале перебування,Zezwolenie na pobyt stały,opłata skarbowa,640.0,skarbowa,True,True,False,False,40.0,False,brak danych w pliku źródłowym
+obywatelstwo,Визнання громадянином Польщі,Uznanie za obywatela polskiego,opłata skarbowa,1000.0,skarbowa,True,True,False,False,50.0,False,brak danych w pliku źródłowym
+karta_pobytu_100,Друк Карти Побиту 100%,Wydanie karty pobytu,opłata za dokument,100.0,karta,True,False,False,False,60.0,True
+karta_cukr,Друк Карти CUKR,Wydanie karty pobytu CUKR,opłata za dokument,100.0,karta,True,False,False,False,70.0,False,brak danych w pliku źródłowym
+karta_pobytu_50,Друк Карти Побиту 50%,Wydanie karty pobytu - ulga 50%,opłata za dokument,50.0,karta,True,False,False,False,80.0,False,brak danych w pliku źródłowym
+pelnomocnictwo,Оплата за доручення,Pełnomocnictwo,opłata skarbowa,17.0,skarbowa,True,False,False,True,90.0,True

@@ -1,0 +1,55 @@
+menu_id,order,button_key,label_pl,label_ua,action,target_menu,content_key,payment_type_id,description
+main,1.0,about,📘 O CUKR,📘 Про CUKR,content,section_about,about_cukr
+main,2.0,requirements,📋 Wymagania,📋 Вимоги,content,section_requirements,requirements
+main,3.0,documents,📄 Dokumenty,📄 Документи,content,section_documents,documents
+main,4.0,photo,📸 Zdjęcie do wniosku,📸 Фото до заяви,content,section_photo,photo
+main,5.0,fees,💳 Opłaty,💳 Оплати,content,section_fees,fees
+main,6.0,how,🖥️ Jak złożyć wniosek,🖥️ Як подати заяву,content,section_how,how_to_apply
+main,7.0,office,📬 Kontakt z urzędem,📬 Контакт з ужондом,content,section_office,office_contact
+main,8.0,appeals,📨 Odwołania,📨 Оскарження,content,section_appeals,appeals
+main,9.0,faq,❓ FAQ,❓ FAQ,content,section_faq,faq
+main,10.0,errors,⚠️ Najczęstsze błędy,⚠️ Найчастіші помилки,content,section_errors,common_errors
+main,11.0,premium,🔐 Instrukcja premium,🔐 Преміум-інструкція,content,section_premium,premium
+main,12.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_about,1.0,go_requirements,📋 Wymagania,📋 Вимоги,content,section_requirements,requirements
+section_about,2.0,go_how,🖥️ Jak złożyć wniosek,🖥️ Як подати заяву,content,section_how,how_to_apply
+section_about,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_about,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_requirements,1.0,go_documents,📄 Dokumenty,📄 Документи,content,section_documents,documents
+section_requirements,2.0,go_photo,📸 Zdjęcie do wniosku,📸 Фото до заяви,content,section_photo,photo
+section_requirements,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_requirements,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_documents,1.0,go_photo,📸 Zdjęcie do wniosku,📸 Фото до заяви,content,section_photo,photo
+section_documents,2.0,go_fees,💳 Opłaty,💳 Оплати,content,section_fees,fees
+section_documents,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_documents,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_photo,1.0,go_errors,⚠️ Najczęstsze błędy,⚠️ Найчастіші помилки,content,section_errors,common_errors
+section_photo,2.0,go_how,🖥️ Jak złożyć wniosek,🖥️ Як подати заяву,content,section_how,how_to_apply
+section_photo,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_photo,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_fees,1.0,pay_all,💳 Chcę dokonać opłat,💳 Хочу здійснити оплати,payment,,,cukr_all,Generuje 100 + 340
+section_fees,2.0,go_documents,📄 Dokumenty,📄 Документи,content,section_documents,documents
+section_fees,3.0,go_how,🖥️ Jak złożyć wniosek,🖥️ Як подати заяву,content,section_how,how_to_apply
+section_fees,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_fees,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_how,1.0,go_errors,⚠️ Najczęstsze błędy,⚠️ Найчастіші помилки,content,section_errors,common_errors
+section_how,2.0,go_office,📬 Kontakt z urzędem,📬 Контакт з ужондом,content,section_office,office_contact
+section_how,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_how,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_office,1.0,go_appeals,📨 Odwołania,📨 Оскарження,content,section_appeals,appeals
+section_office,2.0,go_errors,⚠️ Najczęstsze błędy,⚠️ Найчастіші помилки,content,section_errors,common_errors
+section_office,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_office,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_appeals,1.0,appeal_help,👩‍💼 Potrzebuję pomocy w odwołaniu,👩‍💼 Потрібна допомога з оскарженням,help,,help_cta_text
+section_appeals,2.0,go_office,📬 Kontakt z urzędem,📬 Контакт з ужондом,content,section_office,office_contact
+section_appeals,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_faq,1.0,go_requirements,📋 Wymagania,📋 Вимоги,content,section_requirements,requirements
+section_faq,2.0,go_errors,⚠️ Najczęstsze błędy,⚠️ Найчастіші помилки,content,section_errors,common_errors
+section_faq,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_faq,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_errors,1.0,go_how,🖥️ Jak złożyć wniosek,🖥️ Як подати заяву,content,section_how,how_to_apply
+section_errors,90.0,help,👩‍💼 Potrzebuję pomocy w złożeniu,👩‍💼 Потрібна допомога з поданням,help,,help_cta_text
+section_errors,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main
+section_premium,1.0,open_premium,🔓 Otwórz instrukcję premium,🔓 Відкрити преміум-інструкцію,premium,,premium,,W przyszłości link/płatność
+section_premium,2.0,premium_help,👩‍💼 Zamów pomoc konsultanta,👩‍💼 Замовити допомогу консультанта,help,,help_cta_text
+section_premium,99.0,back,🔙 Powrót do CUKR,🔙 Повернутися до CUKR,menu,main

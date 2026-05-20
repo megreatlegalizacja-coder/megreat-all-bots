@@ -1,0 +1,872 @@
+{
+  "bot_texts": [
+    {
+      "key": "choose_language",
+      "pl": "Wybierz język:",
+      "ua": "Оберіть мову:",
+      "description": "Komunikat startowy wyboru języka"
+    },
+    {
+      "key": "main_welcome",
+      "pl": "<b>Witaj w module Karta CUKR</b> 🇺🇦\n\nWybierz temat z menu poniżej.",
+      "ua": "<b>Вітаємо в модулі Карта CUKR</b> 🇺🇦\n\nОберіть тему з меню нижче.",
+      "description": "Powitanie główne"
+    },
+    {
+      "key": "contact_admin_prompt",
+      "pl": "✍️ Opisz krótko swoją sytuację. Administrator otrzyma Twoje zgłoszenie.",
+      "ua": "✍️ Коротко опишіть Вашу ситуацію. Адміністратор отримає звернення.",
+      "description": "Kontakt z administratorem"
+    },
+    {
+      "key": "contact_admin_sent",
+      "pl": "✅ Wiadomość została wysłana do administratora.",
+      "ua": "✅ Повідомлення надіслано адміністратору.",
+      "description": "Potwierdzenie wysłania"
+    },
+    {
+      "key": "admin_reply_prefix",
+      "pl": "👩‍💼 <b>Odpowiedź administratora:</b>",
+      "ua": "👩‍💼 <b>Відповідь адміністратора:</b>",
+      "description": "Prefix odpowiedzi admina"
+    },
+    {
+      "key": "help_cta_text",
+      "pl": "👩‍💼 <b>To może być trudne.</b>\n\nMożesz poprosić o pomoc w złożeniu wniosku CUKR. Opisz sytuację, a administrator skontaktuje się z Tobą.",
+      "ua": "👩‍💼 <b>Це може бути складно.</b>\n\nВи можете попросити допомогу з поданням заяви CUKR. Опишіть ситуацію, і адміністратор зв’яжеться з Вами.",
+      "description": "Treść CTA pomocy"
+    },
+    {
+      "key": "about_cukr",
+      "pl": "<b>📘 O CUKR</b>\n\nKarta CUKR to specjalne zezwolenie na pobyt czasowy dla obywateli Ukrainy posiadających status PESEL UKR.\n\n<b>Najważniejsze:</b>\n• pobyt legalny do 3 lat;\n• praca bez dodatkowego zezwolenia;\n• wniosek składany online przez MOS;\n• procedura ma maksymalnie ograniczać wizyty w urzędzie;\n• po otrzymaniu CUKR tracisz status UKR.\n\n⚠️ Przed złożeniem wniosku sprawdź, czy utrata statusu UKR nie pogorszy Twojej sytuacji.",
+      "ua": "<b>📘 Про CUKR</b>\n\nКарта CUKR — це спеціальний дозвіл на тимчасове перебування для громадян України зі статусом PESEL UKR.\n\n<b>Найважливіше:</b>\n• легальне перебування до 3 років;\n• робота без додаткового дозволу;\n• заява подається онлайн через MOS;\n• процедура має максимально обмежити візити до ужонду;\n• після отримання CUKR Ви втрачаєте статус UKR.\n\n⚠️ Перед поданням перевірте, чи втрата статусу UKR не погіршить Вашу ситуацію.",
+      "description": "O CUKR"
+    },
+    {
+      "key": "requirements",
+      "pl": "<b>📋 Wymagania</b>\n\nAby złożyć wniosek CUKR, przygotuj:\n\n✅ aktywny PESEL UKR;\n✅ legalny pobyt w Polsce;\n✅ Profil Zaufany;\n✅ aktywny numer telefonu;\n✅ aktywny adres e-mail;\n✅ odciski linii papilarnych zapisane w bazie PESEL;\n✅ dane zgodne w rejestrach.\n\n<b>Status UKR — kiedy i ile?</b>\n• status UKR musi być aktywny w dniu składania wniosku;\n• status UKR powinien być aktywny w trakcie procedury;\n• wymagany jest okres co najmniej 365 dni posiadania statusu UKR.\n\n⚠️ Brak odcisków palców w PESEL albo przerwa w statusie UKR może zablokować sprawę.",
+      "ua": "<b>📋 Вимоги</b>\n\nЩоб подати заяву CUKR, підготуйте:\n\n✅ активний PESEL UKR;\n✅ легальне перебування в Польщі;\n✅ Profil Zaufany;\n✅ активний номер телефону;\n✅ активну електронну пошту;\n✅ відбитки пальців у базі PESEL;\n✅ узгоджені дані в реєстрах.\n\n<b>Статус UKR — коли і скільки?</b>\n• статус UKR має бути активний у день подання заяви;\n• статус UKR має залишатися активним під час процедури;\n• потрібно мати статус UKR щонайменше 365 днів.\n\n⚠️ Відсутність відбитків пальців у PESEL або перерва в статусі UKR може заблокувати справу.",
+      "description": "Wymagania"
+    },
+    {
+      "key": "documents",
+      "pl": "<b>📄 Dokumenty</b>\n\nWedług obecnej listy MOS do CUKR przygotuj:\n\n• formularz wniosku w MOS;\n• aktualne zdjęcie cyfrowe JPG;\n• potwierdzenie opłaty za wydanie karty pobytu;\n• potwierdzenie opłaty za udzielenie zezwolenia na pobyt czasowy.\n• <b>karta wzoru podpisu odręcznego!</b>\n\n⚠️ MOS obecnie nie wskazuje obowiązku dodawania skanu paszportu.\n\n<b>Dzieci i dane rodzinne</b>\nW indywidualnych sytuacjach urząd może poprosić o akt urodzenia dziecka, tłumaczenie przysięgłe albo dokumenty potwierdzające dane.",
+      "ua": "<b>📄 Документи</b>\n\nЗа актуальним переліком MOS для CUKR підготуйте:\n\n• формуляр заяви в MOS;\n• актуальне цифрове фото JPG;\n• підтвердження оплати за видачу карти побиту;\n• підтвердження оплати за дозвіл на тимчасове перебування.\n• <b>аркуш зі взірцем власноручного підпису!</b>\n\n⚠️ Наразі MOS не вказує обов’язку додавати скан паспорта.\n\n<b>Діти та сімейні дані</b>\nВ індивідуальних ситуаціях ужонд може попросити акт народження дитини, присяжний переклад або документи для підтвердження даних.",
+      "description": "Dokumenty"
+    },
+    {
+      "key": "photo",
+      "pl": "<b>📸 Zdjęcie do wniosku</b>\n\n<b>Wymagania techniczne:</b>\n• format: JPG;\n• rozmiar: 684 × 883 px;\n• maksymalny rozmiar pliku: 2,5 MB;\n• zdjęcie wykonane mniej niż 6 miesięcy temu.\n\n<b>Twarz i postawa:</b>\n• twarz zajmuje 70–80% wysokości zdjęcia;\n• neutralne lub jasne tło;\n• neutralny wyraz twarzy;\n• oczy otwarte i patrzą prosto w obiektyw;\n• bez okularów, czapek i opasek;\n• bez cieni na twarzy;\n• zdjęcie ostre, bez filtrów i retuszu.\n\n⚠️ Zdjęcie nie powinno być selfie ani screenshotem.",
+      "ua": "<b>📸 Фото до заяви</b>\n\n<b>Технічні вимоги:</b>\n• формат: JPG;\n• розмір: 684 × 883 px;\n• максимальний розмір файлу: 2,5 MB;\n• фото зроблене менше ніж 6 місяців тому.\n\n<b>Обличчя і постава:</b>\n• обличчя займає 70–80% висоти фото;\n• нейтральний або світлий фон;\n• нейтральний вираз обличчя;\n• очі відкриті й дивляться прямо в об’єктив;\n• без окулярів, шапок і пов’язок;\n• без тіней на обличчі;\n• фото чітке, без фільтрів і ретуші.\n\n⚠️ Фото не має бути селфі або скріншотом.",
+      "description": "Zdjęcie"
+    },
+    {
+      "key": "fees",
+      "pl": "<b>💳 Opłaty</b>\n\nDo wniosku CUKR potrzebne są 2 opłaty:\n\n<b>1️⃣ 100 zł</b> — opłata za wydanie karty pobytu CUKR.\n\n<b>2️⃣ 340 zł</b> — opłata skarbowa za udzielenie zezwolenia na pobyt czasowy, w które przekształca się ochrona czasowa.\n\n⚠️ Potwierdzenia opłat najlepiej zapisać jako PDF i dodać w MOS.\n\nRekwizyty zależą od województwa.",
+      "ua": "<b>💳 Оплати</b>\n\nДля заяви CUKR потрібні 2 оплати:\n\n<b>1️⃣ 100 zł</b> — оплата за видачу карти побиту CUKR.\n\n<b>2️⃣ 340 zł</b> — гербовий збір за надання дозволу на тимчасове перебування, у яке перетворюється тимчасовий захист.\n\n⚠️ Підтвердження оплат краще зберегти як PDF і додати в MOS.\n\nРеквізити залежать від воєводства.",
+      "description": "Opłaty"
+    },
+    {
+      "key": "how_to_apply",
+      "pl": "<b>🖥️ Jak złożyć wniosek</b>\n\n<b>Krok po kroku:</b>\n1️⃣ Zaloguj się do MOS przez Profil Zaufany.\n2️⃣ Wybierz kategorię Karta CUKR.\n3️⃣ Wypełnij formularz.\n4️⃣ Dodaj zdjęcie JPG.\n5️⃣ Dodaj potwierdzenia opłat.\n6️⃣ Podpisz wniosek Profilem Zaufanym.\n7️⃣ Wyślij wniosek.\n\n⚠️ Przed rozpoczęciem przygotuj wszystkie pliki. System może wylogować użytkownika po dłuższej bezczynności.",
+      "ua": "<b>🖥️ Як подати заяву</b>\n\n<b>Крок за кроком:</b>\n1️⃣ Увійдіть до MOS через Profil Zaufany.\n2️⃣ Оберіть категорію Karta CUKR.\n3️⃣ Заповніть формуляр.\n4️⃣ Додайте фото JPG.\n5️⃣ Додайте підтвердження оплат.\n6️⃣ Підпишіть заяву Profil Zaufany.\n7️⃣ Надішліть заяву.\n\n⚠️ Перед початком підготуйте всі файли. Система може вийти з акаунта після довгої бездіяльності.",
+      "description": "Jak złożyć"
+    },
+    {
+      "key": "office_contact",
+      "pl": "<b>📬 Kontakt z urzędem / dodatkowa weryfikacja</b>\n\nProcedura CUKR została przygotowana tak, aby maksymalnie ograniczyć konieczność wizyt w urzędzie.\n\nW większości przypadków sprawa powinna być prowadzona elektronicznie przez MOS.\n\n⚠️ Jednak w indywidualnych sytuacjach inspektor może uznać za konieczne:\n• uzupełnienie danych;\n• poprawę zdjęcia;\n• dodatkowe dokumenty;\n• wyjaśnienia;\n• osobiste stawiennictwo.\n\nRegularnie sprawdzaj MOS, e-mail i telefon podany we wniosku.",
+      "ua": "<b>📬 Контакт з ужондом / додаткова перевірка</b>\n\nПроцедура CUKR створена так, щоб максимально обмежити необхідність візитів до ужонду.\n\nУ більшості випадків справа має вестися електронно через MOS.\n\n⚠️ Але в індивідуальних ситуаціях інспектор може визнати необхідним:\n• доповнення даних;\n• виправлення фото;\n• додаткові документи;\n• пояснення;\n• особисту явку.\n\nРегулярно перевіряйте MOS, e-mail і телефон, подані в заяві.",
+      "description": "Kontakt z urzędem"
+    },
+    {
+      "key": "appeals",
+      "pl": "<b>📨 Odwołania</b>\n\nJeżeli w sprawie CUKR zostanie wydana decyzja odmowna:\n\n• sprawdź pouczenie w decyzji;\n• zwróć uwagę na termin odwołania;\n• zachowaj decyzję i dokumenty ze sprawy;\n• przygotuj numer sprawy i potwierdzenia z MOS.\n\n⚠️ Każda odmowa wymaga indywidualnej analizy. Nie wysyłaj odwołania „na wzór” bez sprawdzenia podstaw decyzji.",
+      "ua": "<b>📨 Оскарження</b>\n\nЯкщо у справі CUKR буде видано відмовне рішення:\n\n• перевірте pouczenie в рішенні;\n• зверніть увагу на строк оскарження;\n• збережіть рішення і документи зі справи;\n• підготуйте номер справи і підтвердження з MOS.\n\n⚠️ Кожна відмова потребує індивідуального аналізу. Не надсилайте оскарження “за шаблоном” без перевірки підстав рішення.",
+      "description": "Odwołania"
+    },
+    {
+      "key": "faq",
+      "pl": "<b>❓ FAQ</b>\n\n<b>Czy po CUKR tracę status UKR?</b>\nTak.\n\n<b>Czy można pracować?</b>\nTak, bez dodatkowego zezwolenia.\n\n<b>Czy potrzebny jest Profil Zaufany?</b>\nTak.\n\n<b>Czy trzeba mieć odciski palców?</b>\nTak, powinny być zapisane w PESEL.\n\n<b>Czy trzeba dodać skan paszportu?</b>\nObecnie MOS tego nie wymaga.\n\n<b>Czy potrzebny jest e-mail i telefon?</b>\nTak, muszą być aktywne.",
+      "ua": "<b>❓ FAQ</b>\n\n<b>Чи після CUKR втрачається статус UKR?</b>\nТак.\n\n<b>Чи можна працювати?</b>\nТак, без додаткового дозволу.\n\n<b>Чи потрібен Profil Zaufany?</b>\nТак.\n\n<b>Чи потрібні відбитки пальців?</b>\nТак, вони мають бути в PESEL.\n\n<b>Чи потрібно додавати скан паспорта?</b>\nНаразі MOS цього не вимагає.\n\n<b>Чи потрібні e-mail і телефон?</b>\nТак, вони мають бути активні.",
+      "description": "FAQ"
+    },
+    {
+      "key": "common_errors",
+      "pl": "<b>⚠️ Najczęstsze błędy</b>\n\n❌ brak aktywnego PESEL UKR;\n❌ status UKR krócej niż 365 dni;\n❌ brak odcisków palców w PESEL;\n❌ błędne zdjęcie;\n❌ zły format lub rozmiar pliku;\n❌ nieczytelny PDF opłaty;\n❌ problem z Profilem Zaufanym;\n❌ niezgodność danych;\n❌ błędny numer telefonu lub e-mail.\n\n✅ Większość problemów można wykryć przed wysłaniem wniosku.",
+      "ua": "<b>⚠️ Найчастіші помилки</b>\n\n❌ немає активного PESEL UKR;\n❌ статус UKR менше ніж 365 днів;\n❌ немає відбитків пальців у PESEL;\n❌ неправильне фото;\n❌ неправильний формат або розмір файлу;\n❌ нечіткий PDF оплати;\n❌ проблема з Profil Zaufany;\n❌ невідповідність даних;\n❌ неправильний телефон або e-mail.\n\n✅ Більшість проблем можна виявити до надсилання заяви.",
+      "description": "Najczęstsze błędy"
+    },
+    {
+      "key": "premium",
+      "pl": "<b>🔐 Instrukcja premium</b>\n\nPełna instrukcja może obejmować:\n• proces MOS krok po kroku;\n• przykłady poprawnych dokumentów;\n• checklistę przed wysłaniem;\n• pomoc przy błędach systemu;\n• aktualizacje procedury CUKR.\n\n🔒 Dostęp może być płatny.",
+      "ua": "<b>🔐 Преміум-інструкція</b>\n\nПовна інструкція може включати:\n• процес MOS крок за кроком;\n• приклади правильних документів;\n• чекліст перед надсиланням;\n• допомогу при помилках системи;\n• оновлення процедури CUKR.\n\n🔒 Доступ може бути платним.",
+      "description": "Premium"
+    },
+    {
+      "key": "payment_choose_voivodeship",
+      "pl": "Wybierz województwo do opłat CUKR:",
+      "ua": "Оберіть воєводство для оплат CUKR:",
+      "description": "Płatności - województwo"
+    },
+    {
+      "key": "payment_enter_name",
+      "pl": "Wpisz imię i nazwisko osoby, której dotyczy opłata, literami łacińskimi.\nPrzykład: IVAN PETRENKO",
+      "ua": "Введіть ім’я та прізвище особи, якої стосується оплата, латинськими літерами.\nНаприклад: IVAN PETRENKO",
+      "description": "Płatności - imię"
+    },
+    {
+      "key": "payment_enter_birth",
+      "pl": "Wpisz datę urodzenia w formacie DD.MM.RRRR.\nPrzykład: 01.01.1990",
+      "ua": "Введіть дату народження у форматі ДД.ММ.РРРР.\nНаприклад: 01.01.1990",
+      "description": "Płatności - data"
+    },
+    {
+      "key": "payment_invalid_name",
+      "pl": "⚠️ Wpisz imię i nazwisko literami łacińskimi.",
+      "ua": "⚠️ Введіть ім’я та прізвище латинськими літерами.",
+      "description": "Walidacja imienia"
+    },
+    {
+      "key": "payment_invalid_date",
+      "pl": "⚠️ Nieprawidłowa data. Użyj formatu DD.MM.RRRR.",
+      "ua": "⚠️ Неправильна дата. Використайте формат ДД.ММ.РРРР.",
+      "description": "Walidacja daty"
+    },
+    {
+      "key": "payment_ready",
+      "pl": "<b>✅ Dane do opłat CUKR są gotowe</b>",
+      "ua": "<b>✅ Дані для оплат CUKR готові</b>",
+      "description": "Nagłówek płatności"
+    },
+    {
+      "key": "payment_route_missing",
+      "pl": "⚠️ W bazie nie znaleziono danych do tej opłaty dla wybranego województwa.",
+      "ua": "⚠️ У базі не знайдено реквізитів для цієї оплати у вибраному воєводстві.",
+      "description": "Brak route"
+    }
+  ],
+  "bot_menus": [
+    {
+      "menu_id": "main",
+      "title_key": "main_welcome",
+      "parent_menu_id": null,
+      "description": "Menu główne CUKR"
+    },
+    {
+      "menu_id": "section_about",
+      "title_key": "about_cukr",
+      "parent_menu_id": "main",
+      "description": "Po treści O CUKR"
+    },
+    {
+      "menu_id": "section_requirements",
+      "title_key": "requirements",
+      "parent_menu_id": "main",
+      "description": "Po treści wymagania"
+    },
+    {
+      "menu_id": "section_documents",
+      "title_key": "documents",
+      "parent_menu_id": "main",
+      "description": "Po treści dokumenty"
+    },
+    {
+      "menu_id": "section_photo",
+      "title_key": "photo",
+      "parent_menu_id": "main",
+      "description": "Po treści zdjęcie"
+    },
+    {
+      "menu_id": "section_fees",
+      "title_key": "fees",
+      "parent_menu_id": "main",
+      "description": "Po treści opłaty"
+    },
+    {
+      "menu_id": "section_how",
+      "title_key": "how_to_apply",
+      "parent_menu_id": "main",
+      "description": "Po treści jak złożyć"
+    },
+    {
+      "menu_id": "section_office",
+      "title_key": "office_contact",
+      "parent_menu_id": "main",
+      "description": "Po treści kontakt z urzędem"
+    },
+    {
+      "menu_id": "section_appeals",
+      "title_key": "appeals",
+      "parent_menu_id": "main",
+      "description": "Po treści odwołania"
+    },
+    {
+      "menu_id": "section_faq",
+      "title_key": "faq",
+      "parent_menu_id": "main",
+      "description": "Po treści FAQ"
+    },
+    {
+      "menu_id": "section_errors",
+      "title_key": "common_errors",
+      "parent_menu_id": "main",
+      "description": "Po treści błędy"
+    },
+    {
+      "menu_id": "section_premium",
+      "title_key": "premium",
+      "parent_menu_id": "main",
+      "description": "Po treści premium"
+    }
+  ],
+  "bot_buttons": [
+    {
+      "menu_id": "main",
+      "order": 1.0,
+      "button_key": "about",
+      "label_pl": "📘 O CUKR",
+      "label_ua": "📘 Про CUKR",
+      "action": "content",
+      "target_menu": "section_about",
+      "content_key": "about_cukr",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 2.0,
+      "button_key": "requirements",
+      "label_pl": "📋 Wymagania",
+      "label_ua": "📋 Вимоги",
+      "action": "content",
+      "target_menu": "section_requirements",
+      "content_key": "requirements",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 3.0,
+      "button_key": "documents",
+      "label_pl": "📄 Dokumenty",
+      "label_ua": "📄 Документи",
+      "action": "content",
+      "target_menu": "section_documents",
+      "content_key": "documents",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 4.0,
+      "button_key": "photo",
+      "label_pl": "📸 Zdjęcie do wniosku",
+      "label_ua": "📸 Фото до заяви",
+      "action": "content",
+      "target_menu": "section_photo",
+      "content_key": "photo",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 5.0,
+      "button_key": "fees",
+      "label_pl": "💳 Opłaty",
+      "label_ua": "💳 Оплати",
+      "action": "content",
+      "target_menu": "section_fees",
+      "content_key": "fees",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 6.0,
+      "button_key": "how",
+      "label_pl": "🖥️ Jak złożyć wniosek",
+      "label_ua": "🖥️ Як подати заяву",
+      "action": "content",
+      "target_menu": "section_how",
+      "content_key": "how_to_apply",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 7.0,
+      "button_key": "office",
+      "label_pl": "📬 Kontakt z urzędem",
+      "label_ua": "📬 Контакт з ужондом",
+      "action": "content",
+      "target_menu": "section_office",
+      "content_key": "office_contact",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 8.0,
+      "button_key": "appeals",
+      "label_pl": "📨 Odwołania",
+      "label_ua": "📨 Оскарження",
+      "action": "content",
+      "target_menu": "section_appeals",
+      "content_key": "appeals",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 9.0,
+      "button_key": "faq",
+      "label_pl": "❓ FAQ",
+      "label_ua": "❓ FAQ",
+      "action": "content",
+      "target_menu": "section_faq",
+      "content_key": "faq",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 10.0,
+      "button_key": "errors",
+      "label_pl": "⚠️ Najczęstsze błędy",
+      "label_ua": "⚠️ Найчастіші помилки",
+      "action": "content",
+      "target_menu": "section_errors",
+      "content_key": "common_errors",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 11.0,
+      "button_key": "premium",
+      "label_pl": "🔐 Instrukcja premium",
+      "label_ua": "🔐 Преміум-інструкція",
+      "action": "content",
+      "target_menu": "section_premium",
+      "content_key": "premium",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "main",
+      "order": 12.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_about",
+      "order": 1.0,
+      "button_key": "go_requirements",
+      "label_pl": "📋 Wymagania",
+      "label_ua": "📋 Вимоги",
+      "action": "content",
+      "target_menu": "section_requirements",
+      "content_key": "requirements",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_about",
+      "order": 2.0,
+      "button_key": "go_how",
+      "label_pl": "🖥️ Jak złożyć wniosek",
+      "label_ua": "🖥️ Як подати заяву",
+      "action": "content",
+      "target_menu": "section_how",
+      "content_key": "how_to_apply",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_about",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_about",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_requirements",
+      "order": 1.0,
+      "button_key": "go_documents",
+      "label_pl": "📄 Dokumenty",
+      "label_ua": "📄 Документи",
+      "action": "content",
+      "target_menu": "section_documents",
+      "content_key": "documents",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_requirements",
+      "order": 2.0,
+      "button_key": "go_photo",
+      "label_pl": "📸 Zdjęcie do wniosku",
+      "label_ua": "📸 Фото до заяви",
+      "action": "content",
+      "target_menu": "section_photo",
+      "content_key": "photo",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_requirements",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_requirements",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_documents",
+      "order": 1.0,
+      "button_key": "go_photo",
+      "label_pl": "📸 Zdjęcie do wniosku",
+      "label_ua": "📸 Фото до заяви",
+      "action": "content",
+      "target_menu": "section_photo",
+      "content_key": "photo",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_documents",
+      "order": 2.0,
+      "button_key": "go_fees",
+      "label_pl": "💳 Opłaty",
+      "label_ua": "💳 Оплати",
+      "action": "content",
+      "target_menu": "section_fees",
+      "content_key": "fees",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_documents",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_documents",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_photo",
+      "order": 1.0,
+      "button_key": "go_errors",
+      "label_pl": "⚠️ Najczęstsze błędy",
+      "label_ua": "⚠️ Найчастіші помилки",
+      "action": "content",
+      "target_menu": "section_errors",
+      "content_key": "common_errors",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_photo",
+      "order": 2.0,
+      "button_key": "go_how",
+      "label_pl": "🖥️ Jak złożyć wniosek",
+      "label_ua": "🖥️ Як подати заяву",
+      "action": "content",
+      "target_menu": "section_how",
+      "content_key": "how_to_apply",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_photo",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_photo",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_fees",
+      "order": 1.0,
+      "button_key": "pay_all",
+      "label_pl": "💳 Chcę dokonać opłat",
+      "label_ua": "💳 Хочу здійснити оплати",
+      "action": "payment",
+      "target_menu": null,
+      "content_key": null,
+      "payment_type_id": "cukr_all",
+      "description": "Generuje 100 + 340"
+    },
+    {
+      "menu_id": "section_fees",
+      "order": 2.0,
+      "button_key": "go_documents",
+      "label_pl": "📄 Dokumenty",
+      "label_ua": "📄 Документи",
+      "action": "content",
+      "target_menu": "section_documents",
+      "content_key": "documents",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_fees",
+      "order": 3.0,
+      "button_key": "go_how",
+      "label_pl": "🖥️ Jak złożyć wniosek",
+      "label_ua": "🖥️ Як подати заяву",
+      "action": "content",
+      "target_menu": "section_how",
+      "content_key": "how_to_apply",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_fees",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_fees",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_how",
+      "order": 1.0,
+      "button_key": "go_errors",
+      "label_pl": "⚠️ Najczęstsze błędy",
+      "label_ua": "⚠️ Найчастіші помилки",
+      "action": "content",
+      "target_menu": "section_errors",
+      "content_key": "common_errors",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_how",
+      "order": 2.0,
+      "button_key": "go_office",
+      "label_pl": "📬 Kontakt z urzędem",
+      "label_ua": "📬 Контакт з ужондом",
+      "action": "content",
+      "target_menu": "section_office",
+      "content_key": "office_contact",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_how",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_how",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_office",
+      "order": 1.0,
+      "button_key": "go_appeals",
+      "label_pl": "📨 Odwołania",
+      "label_ua": "📨 Оскарження",
+      "action": "content",
+      "target_menu": "section_appeals",
+      "content_key": "appeals",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_office",
+      "order": 2.0,
+      "button_key": "go_errors",
+      "label_pl": "⚠️ Najczęstsze błędy",
+      "label_ua": "⚠️ Найчастіші помилки",
+      "action": "content",
+      "target_menu": "section_errors",
+      "content_key": "common_errors",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_office",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_office",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_appeals",
+      "order": 1.0,
+      "button_key": "appeal_help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w odwołaniu",
+      "label_ua": "👩‍💼 Потрібна допомога з оскарженням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_appeals",
+      "order": 2.0,
+      "button_key": "go_office",
+      "label_pl": "📬 Kontakt z urzędem",
+      "label_ua": "📬 Контакт з ужондом",
+      "action": "content",
+      "target_menu": "section_office",
+      "content_key": "office_contact",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_appeals",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_faq",
+      "order": 1.0,
+      "button_key": "go_requirements",
+      "label_pl": "📋 Wymagania",
+      "label_ua": "📋 Вимоги",
+      "action": "content",
+      "target_menu": "section_requirements",
+      "content_key": "requirements",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_faq",
+      "order": 2.0,
+      "button_key": "go_errors",
+      "label_pl": "⚠️ Najczęstsze błędy",
+      "label_ua": "⚠️ Найчастіші помилки",
+      "action": "content",
+      "target_menu": "section_errors",
+      "content_key": "common_errors",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_faq",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_faq",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_errors",
+      "order": 1.0,
+      "button_key": "go_how",
+      "label_pl": "🖥️ Jak złożyć wniosek",
+      "label_ua": "🖥️ Як подати заяву",
+      "action": "content",
+      "target_menu": "section_how",
+      "content_key": "how_to_apply",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_errors",
+      "order": 90.0,
+      "button_key": "help",
+      "label_pl": "👩‍💼 Potrzebuję pomocy w złożeniu",
+      "label_ua": "👩‍💼 Потрібна допомога з поданням",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_errors",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_premium",
+      "order": 1.0,
+      "button_key": "open_premium",
+      "label_pl": "🔓 Otwórz instrukcję premium",
+      "label_ua": "🔓 Відкрити преміум-інструкцію",
+      "action": "premium",
+      "target_menu": null,
+      "content_key": "premium",
+      "payment_type_id": null,
+      "description": "W przyszłości link/płatność"
+    },
+    {
+      "menu_id": "section_premium",
+      "order": 2.0,
+      "button_key": "premium_help",
+      "label_pl": "👩‍💼 Zamów pomoc konsultanta",
+      "label_ua": "👩‍💼 Замовити допомогу консультанта",
+      "action": "help",
+      "target_menu": null,
+      "content_key": "help_cta_text",
+      "payment_type_id": null,
+      "description": null
+    },
+    {
+      "menu_id": "section_premium",
+      "order": 99.0,
+      "button_key": "back",
+      "label_pl": "🔙 Powrót do CUKR",
+      "label_ua": "🔙 Повернутися до CUKR",
+      "action": "menu",
+      "target_menu": "main",
+      "content_key": null,
+      "payment_type_id": null,
+      "description": null
+    }
+  ]
+}

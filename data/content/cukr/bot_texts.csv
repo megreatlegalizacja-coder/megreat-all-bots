@@ -1,0 +1,317 @@
+key,pl,ua,description
+choose_language,Wybierz język:,Оберіть мову:,Komunikat startowy wyboru języka
+main_welcome,"<b>Witaj w module Karta CUKR</b> 🇺🇦
+
+Wybierz temat z menu poniżej.","<b>Вітаємо в модулі Карта CUKR</b> 🇺🇦
+
+Оберіть тему з меню нижче.",Powitanie główne
+contact_admin_prompt,✍️ Opisz krótko swoją sytuację. Administrator otrzyma Twoje zgłoszenie.,✍️ Коротко опишіть Вашу ситуацію. Адміністратор отримає звернення.,Kontakt z administratorem
+contact_admin_sent,✅ Wiadomość została wysłana do administratora.,✅ Повідомлення надіслано адміністратору.,Potwierdzenie wysłania
+admin_reply_prefix,👩‍💼 <b>Odpowiedź administratora:</b>,👩‍💼 <b>Відповідь адміністратора:</b>,Prefix odpowiedzi admina
+help_cta_text,"👩‍💼 <b>To może być trudne.</b>
+
+Możesz poprosić o pomoc w złożeniu wniosku CUKR. Opisz sytuację, a administrator skontaktuje się z Tobą.","👩‍💼 <b>Це може бути складно.</b>
+
+Ви можете попросити допомогу з поданням заяви CUKR. Опишіть ситуацію, і адміністратор зв’яжеться з Вами.",Treść CTA pomocy
+about_cukr,"<b>📘 O CUKR</b>
+
+Karta CUKR to specjalne zezwolenie na pobyt czasowy dla obywateli Ukrainy posiadających status PESEL UKR.
+
+<b>Najważniejsze:</b>
+• pobyt legalny do 3 lat;
+• praca bez dodatkowego zezwolenia;
+• wniosek składany online przez MOS;
+• procedura ma maksymalnie ograniczać wizyty w urzędzie;
+• po otrzymaniu CUKR tracisz status UKR.
+
+⚠️ Przed złożeniem wniosku sprawdź, czy utrata statusu UKR nie pogorszy Twojej sytuacji.","<b>📘 Про CUKR</b>
+
+Карта CUKR — це спеціальний дозвіл на тимчасове перебування для громадян України зі статусом PESEL UKR.
+
+<b>Найважливіше:</b>
+• легальне перебування до 3 років;
+• робота без додаткового дозволу;
+• заява подається онлайн через MOS;
+• процедура має максимально обмежити візити до ужонду;
+• після отримання CUKR Ви втрачаєте статус UKR.
+
+⚠️ Перед поданням перевірте, чи втрата статусу UKR не погіршить Вашу ситуацію.",O CUKR
+requirements,"<b>📋 Wymagania</b>
+
+Aby złożyć wniosek CUKR, przygotuj:
+
+✅ aktywny PESEL UKR;
+✅ legalny pobyt w Polsce;
+✅ Profil Zaufany;
+✅ aktywny numer telefonu;
+✅ aktywny adres e-mail;
+✅ odciski linii papilarnych zapisane w bazie PESEL;
+✅ dane zgodne w rejestrach.
+
+<b>Status UKR — kiedy i ile?</b>
+• status UKR musi być aktywny w dniu składania wniosku;
+• status UKR powinien być aktywny w trakcie procedury;
+• wymagany jest okres co najmniej 365 dni posiadania statusu UKR.
+
+⚠️ Brak odcisków palców w PESEL albo przerwa w statusie UKR może zablokować sprawę.","<b>📋 Вимоги</b>
+
+Щоб подати заяву CUKR, підготуйте:
+
+✅ активний PESEL UKR;
+✅ легальне перебування в Польщі;
+✅ Profil Zaufany;
+✅ активний номер телефону;
+✅ активну електронну пошту;
+✅ відбитки пальців у базі PESEL;
+✅ узгоджені дані в реєстрах.
+
+<b>Статус UKR — коли і скільки?</b>
+• статус UKR має бути активний у день подання заяви;
+• статус UKR має залишатися активним під час процедури;
+• потрібно мати статус UKR щонайменше 365 днів.
+
+⚠️ Відсутність відбитків пальців у PESEL або перерва в статусі UKR може заблокувати справу.",Wymagania
+documents,"<b>📄 Dokumenty</b>
+
+Według obecnej listy MOS do CUKR przygotuj:
+
+• formularz wniosku w MOS;
+• aktualne zdjęcie cyfrowe JPG;
+• potwierdzenie opłaty za wydanie karty pobytu;
+• potwierdzenie opłaty za udzielenie zezwolenia na pobyt czasowy.
+• <b>karta wzoru podpisu odręcznego!</b>
+
+⚠️ MOS obecnie nie wskazuje obowiązku dodawania skanu paszportu.
+
+<b>Dzieci i dane rodzinne</b>
+W indywidualnych sytuacjach urząd może poprosić o akt urodzenia dziecka, tłumaczenie przysięgłe albo dokumenty potwierdzające dane.","<b>📄 Документи</b>
+
+За актуальним переліком MOS для CUKR підготуйте:
+
+• формуляр заяви в MOS;
+• актуальне цифрове фото JPG;
+• підтвердження оплати за видачу карти побиту;
+• підтвердження оплати за дозвіл на тимчасове перебування.
+• <b>аркуш зі взірцем власноручного підпису!</b>
+
+⚠️ Наразі MOS не вказує обов’язку додавати скан паспорта.
+
+<b>Діти та сімейні дані</b>
+В індивідуальних ситуаціях ужонд може попросити акт народження дитини, присяжний переклад або документи для підтвердження даних.",Dokumenty
+photo,"<b>📸 Zdjęcie do wniosku</b>
+
+<b>Wymagania techniczne:</b>
+• format: JPG;
+• rozmiar: 684 × 883 px;
+• maksymalny rozmiar pliku: 2,5 MB;
+• zdjęcie wykonane mniej niż 6 miesięcy temu.
+
+<b>Twarz i postawa:</b>
+• twarz zajmuje 70–80% wysokości zdjęcia;
+• neutralne lub jasne tło;
+• neutralny wyraz twarzy;
+• oczy otwarte i patrzą prosto w obiektyw;
+• bez okularów, czapek i opasek;
+• bez cieni na twarzy;
+• zdjęcie ostre, bez filtrów i retuszu.
+
+⚠️ Zdjęcie nie powinno być selfie ani screenshotem.","<b>📸 Фото до заяви</b>
+
+<b>Технічні вимоги:</b>
+• формат: JPG;
+• розмір: 684 × 883 px;
+• максимальний розмір файлу: 2,5 MB;
+• фото зроблене менше ніж 6 місяців тому.
+
+<b>Обличчя і постава:</b>
+• обличчя займає 70–80% висоти фото;
+• нейтральний або світлий фон;
+• нейтральний вираз обличчя;
+• очі відкриті й дивляться прямо в об’єктив;
+• без окулярів, шапок і пов’язок;
+• без тіней на обличчі;
+• фото чітке, без фільтрів і ретуші.
+
+⚠️ Фото не має бути селфі або скріншотом.",Zdjęcie
+fees,"<b>💳 Opłaty</b>
+
+Do wniosku CUKR potrzebne są 2 opłaty:
+
+<b>1️⃣ 100 zł</b> — opłata za wydanie karty pobytu CUKR.
+
+<b>2️⃣ 340 zł</b> — opłata skarbowa za udzielenie zezwolenia na pobyt czasowy, w które przekształca się ochrona czasowa.
+
+⚠️ Potwierdzenia opłat najlepiej zapisać jako PDF i dodać w MOS.
+
+Rekwizyty zależą od województwa.","<b>💳 Оплати</b>
+
+Для заяви CUKR потрібні 2 оплати:
+
+<b>1️⃣ 100 zł</b> — оплата за видачу карти побиту CUKR.
+
+<b>2️⃣ 340 zł</b> — гербовий збір за надання дозволу на тимчасове перебування, у яке перетворюється тимчасовий захист.
+
+⚠️ Підтвердження оплат краще зберегти як PDF і додати в MOS.
+
+Реквізити залежать від воєводства.",Opłaty
+how_to_apply,"<b>🖥️ Jak złożyć wniosek</b>
+
+<b>Krok po kroku:</b>
+1️⃣ Zaloguj się do MOS przez Profil Zaufany.
+2️⃣ Wybierz kategorię Karta CUKR.
+3️⃣ Wypełnij formularz.
+4️⃣ Dodaj zdjęcie JPG.
+5️⃣ Dodaj potwierdzenia opłat.
+6️⃣ Podpisz wniosek Profilem Zaufanym.
+7️⃣ Wyślij wniosek.
+
+⚠️ Przed rozpoczęciem przygotuj wszystkie pliki. System może wylogować użytkownika po dłuższej bezczynności.","<b>🖥️ Як подати заяву</b>
+
+<b>Крок за кроком:</b>
+1️⃣ Увійдіть до MOS через Profil Zaufany.
+2️⃣ Оберіть категорію Karta CUKR.
+3️⃣ Заповніть формуляр.
+4️⃣ Додайте фото JPG.
+5️⃣ Додайте підтвердження оплат.
+6️⃣ Підпишіть заяву Profil Zaufany.
+7️⃣ Надішліть заяву.
+
+⚠️ Перед початком підготуйте всі файли. Система може вийти з акаунта після довгої бездіяльності.",Jak złożyć
+office_contact,"<b>📬 Kontakt z urzędem / dodatkowa weryfikacja</b>
+
+Procedura CUKR została przygotowana tak, aby maksymalnie ograniczyć konieczność wizyt w urzędzie.
+
+W większości przypadków sprawa powinna być prowadzona elektronicznie przez MOS.
+
+⚠️ Jednak w indywidualnych sytuacjach inspektor może uznać za konieczne:
+• uzupełnienie danych;
+• poprawę zdjęcia;
+• dodatkowe dokumenty;
+• wyjaśnienia;
+• osobiste stawiennictwo.
+
+Regularnie sprawdzaj MOS, e-mail i telefon podany we wniosku.","<b>📬 Контакт з ужондом / додаткова перевірка</b>
+
+Процедура CUKR створена так, щоб максимально обмежити необхідність візитів до ужонду.
+
+У більшості випадків справа має вестися електронно через MOS.
+
+⚠️ Але в індивідуальних ситуаціях інспектор може визнати необхідним:
+• доповнення даних;
+• виправлення фото;
+• додаткові документи;
+• пояснення;
+• особисту явку.
+
+Регулярно перевіряйте MOS, e-mail і телефон, подані в заяві.",Kontakt z urzędem
+appeals,"<b>📨 Odwołania</b>
+
+Jeżeli w sprawie CUKR zostanie wydana decyzja odmowna:
+
+• sprawdź pouczenie w decyzji;
+• zwróć uwagę na termin odwołania;
+• zachowaj decyzję i dokumenty ze sprawy;
+• przygotuj numer sprawy i potwierdzenia z MOS.
+
+⚠️ Każda odmowa wymaga indywidualnej analizy. Nie wysyłaj odwołania „na wzór” bez sprawdzenia podstaw decyzji.","<b>📨 Оскарження</b>
+
+Якщо у справі CUKR буде видано відмовне рішення:
+
+• перевірте pouczenie в рішенні;
+• зверніть увагу на строк оскарження;
+• збережіть рішення і документи зі справи;
+• підготуйте номер справи і підтвердження з MOS.
+
+⚠️ Кожна відмова потребує індивідуального аналізу. Не надсилайте оскарження “за шаблоном” без перевірки підстав рішення.",Odwołania
+faq,"<b>❓ FAQ</b>
+
+<b>Czy po CUKR tracę status UKR?</b>
+Tak.
+
+<b>Czy można pracować?</b>
+Tak, bez dodatkowego zezwolenia.
+
+<b>Czy potrzebny jest Profil Zaufany?</b>
+Tak.
+
+<b>Czy trzeba mieć odciski palców?</b>
+Tak, powinny być zapisane w PESEL.
+
+<b>Czy trzeba dodać skan paszportu?</b>
+Obecnie MOS tego nie wymaga.
+
+<b>Czy potrzebny jest e-mail i telefon?</b>
+Tak, muszą być aktywne.","<b>❓ FAQ</b>
+
+<b>Чи після CUKR втрачається статус UKR?</b>
+Так.
+
+<b>Чи можна працювати?</b>
+Так, без додаткового дозволу.
+
+<b>Чи потрібен Profil Zaufany?</b>
+Так.
+
+<b>Чи потрібні відбитки пальців?</b>
+Так, вони мають бути в PESEL.
+
+<b>Чи потрібно додавати скан паспорта?</b>
+Наразі MOS цього не вимагає.
+
+<b>Чи потрібні e-mail і телефон?</b>
+Так, вони мають бути активні.",FAQ
+common_errors,"<b>⚠️ Najczęstsze błędy</b>
+
+❌ brak aktywnego PESEL UKR;
+❌ status UKR krócej niż 365 dni;
+❌ brak odcisków palców w PESEL;
+❌ błędne zdjęcie;
+❌ zły format lub rozmiar pliku;
+❌ nieczytelny PDF opłaty;
+❌ problem z Profilem Zaufanym;
+❌ niezgodność danych;
+❌ błędny numer telefonu lub e-mail.
+
+✅ Większość problemów można wykryć przed wysłaniem wniosku.","<b>⚠️ Найчастіші помилки</b>
+
+❌ немає активного PESEL UKR;
+❌ статус UKR менше ніж 365 днів;
+❌ немає відбитків пальців у PESEL;
+❌ неправильне фото;
+❌ неправильний формат або розмір файлу;
+❌ нечіткий PDF оплати;
+❌ проблема з Profil Zaufany;
+❌ невідповідність даних;
+❌ неправильний телефон або e-mail.
+
+✅ Більшість проблем можна виявити до надсилання заяви.",Najczęstsze błędy
+premium,"<b>🔐 Instrukcja premium</b>
+
+Pełna instrukcja może obejmować:
+• proces MOS krok po kroku;
+• przykłady poprawnych dokumentów;
+• checklistę przed wysłaniem;
+• pomoc przy błędach systemu;
+• aktualizacje procedury CUKR.
+
+🔒 Dostęp może być płatny.","<b>🔐 Преміум-інструкція</b>
+
+Повна інструкція може включати:
+• процес MOS крок за кроком;
+• приклади правильних документів;
+• чекліст перед надсиланням;
+• допомогу при помилках системи;
+• оновлення процедури CUKR.
+
+🔒 Доступ може бути платним.",Premium
+payment_choose_voivodeship,Wybierz województwo do opłat CUKR:,Оберіть воєводство для оплат CUKR:,Płatności - województwo
+payment_enter_name,"Wpisz imię i nazwisko osoby, której dotyczy opłata, literami łacińskimi.
+Przykład: IVAN PETRENKO","Введіть ім’я та прізвище особи, якої стосується оплата, латинськими літерами.
+Наприклад: IVAN PETRENKO",Płatności - imię
+payment_enter_birth,"Wpisz datę urodzenia w formacie DD.MM.RRRR.
+Przykład: 01.01.1990","Введіть дату народження у форматі ДД.ММ.РРРР.
+Наприклад: 01.01.1990",Płatności - data
+payment_invalid_name,⚠️ Wpisz imię i nazwisko literami łacińskimi.,⚠️ Введіть ім’я та прізвище латинськими літерами.,Walidacja imienia
+payment_invalid_date,⚠️ Nieprawidłowa data. Użyj formatu DD.MM.RRRR.,⚠️ Неправильна дата. Використайте формат ДД.ММ.РРРР.,Walidacja daty
+payment_ready,<b>✅ Dane do opłat CUKR są gotowe</b>,<b>✅ Дані для оплат CUKR готові</b>,Nagłówek płatności
+payment_route_missing,⚠️ W bazie nie znaleziono danych do tej opłaty dla wybranego województwa.,⚠️ У базі не знайдено реквізитів для цієї оплати у вибраному воєводстві.,Brak route

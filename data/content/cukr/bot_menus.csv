@@ -1,0 +1,13 @@
+menu_id,title_key,parent_menu_id,description
+main,main_welcome,,Menu główne CUKR
+section_about,about_cukr,main,Po treści O CUKR
+section_requirements,requirements,main,Po treści wymagania
+section_documents,documents,main,Po treści dokumenty
+section_photo,photo,main,Po treści zdjęcie
+section_fees,fees,main,Po treści opłaty
+section_how,how_to_apply,main,Po treści jak złożyć
+section_office,office_contact,main,Po treści kontakt z urzędem
+section_appeals,appeals,main,Po treści odwołania
+section_faq,faq,main,Po treści FAQ
+section_errors,common_errors,main,Po treści błędy
+section_premium,premium,main,Po treści premium

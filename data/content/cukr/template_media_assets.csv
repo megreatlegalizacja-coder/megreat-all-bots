@@ -1,0 +1,8 @@
+section,media_type,file_name,description
+Profil Zaufany,screenshot,pz_login.png,Screen logowania PZ
+MOS,screenshot,mos_dashboard.png,Panel główny MOS
+MOS,video_youtube,youtube_link,Tutorial MOS
+Zdjęcie,image,good_photo.jpg,Poprawne zdjęcie
+Zdjęcie,image,bad_photo.jpg,Błędne zdjęcie
+Skanowanie,screenshot,ios_notes.png,Skanowanie iOS
+Skanowanie,screenshot,google_drive.png,Skanowanie Android

@@ -1,0 +1,151 @@
+source_row,wojewodztwo,typ_oplaty_original,konto,odbiorca,kwota,tytul_szablon,urzad,source_url
+2.0,Dolnośląskie,OPŁATA ZA ZEZWOLENIE NA POBYT,82 1020 5226 0000 6102 0417 7895,"Gmina Wrocław,
+Wrocław, p. Nowy Targ 1-8,
+PKO Bank Polski S.A.",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Dolnośląski Urząd Wojewódzki we Wrocławiu,https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
+3.0,Kujawsko-Pomorskie,OPŁATA ZA ZEZWOLENIE NA POBYT,52 1240 6960 3892 1000 0000 0000,"Urząd Miasta Bydgoszczy
+Wydział Podatków i Opłat Lokalnych",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Kujawsko-Pomorski Urząd Wojewódzki w Bydgoszczy,https://cudzoziemiec.bydgoszcz.pl/oplaty/
+4.0,Lubelskie,OPŁATA ZA ZEZWOLENIE NA POBYT,95 1240 2092 9329 9200 0620 0000,"Urząd Miasta Lublin, 
+Wydział Podatków",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Lubelski Urząd Wojewódzki w Lublinie,https://cudzoziemcy.lublin.uw.gov.pl/pl/oplaty
+5.0,Lubuskie,OPŁATA ZA ZEZWOLENIE NA POBYT,44 1020 5402 0000 0302 0325 6575,"Urząd Miasta w Gorzowie Wielkopolski
+ul. Sikorskiego 3 - 4
+66-400 Gorzów Wielkopolski",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Lubuski Urząd Wojewódzki w Gorzowie Wielkopolskim,https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/oplaty-za-zalatwienie-sprawy-oraz-dane-do-przelewu
+6.0,Łódzkie,OPŁATA ZA ZEZWOLENIE NA POBYT,50 1240 1037 1111 0011 0925 0073,Urząd Miasta Łodzi,340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Łódzki Urząd Wojewódzki w Łodzi,https://www.gov.pl/web/uw-lodzki/tabela-oplat
+7.0,Małopolskie,OPŁATA ZA ZEZWOLENIE NA POBYT,49 1020 2892 2276 3005 0000 0000,"Wydział Podatków i Opłat UMK Kraków, aleja Powstania Warszawskiego 10",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Małopolski Urząd Wojewódzki w Krakowie,https://infoopt.pl/oplaty/
+8.0,Mazowieckie,OPŁATA ZA ZEZWOLENIE NA POBYT,21 1030 1508 0000 0005 5000 0070,"Urząd Miasta Stołecznego Warszawy
+ul. Obozowa 57, 01-161 Warszawa",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Mazowiecki Urząd Wojewódzki w Warszawie,https://migrant.wsc.mazowieckie.pl/pl/wskazowki/oplaty
+9.0,Opolskie,OPŁATA ZA ZEZWOLENIE NA POBYT,03 1160 2202 0000 0002 1515 3249,Urząd Miasta Opola,340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Opolski Urząd Wojewódzki w Opolu,https://cudzoziemcy.e-wojewoda.pl/wskazowki/oplaty
+10.0,Podkarpackie,OPŁATA ZA ZEZWOLENIE NA POBYT,90 1240 6960 3851 0062 0000 0423,"Urząd Miasta Rzeszowa, Rzeszów ul. Rynek 1,",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Podkarpacki Urząd Wojewódzki w Rzeszowie,https://rzeszow.uw.gov.pl/dla-klienta/cudzoziemcy/aktualnosci
+11.0,Podlaskie,OPŁATA ZA ZEZWOLENIE NA POBYT,26 1240 5211 1111 0010 3553 3132,Urząd Miejski w Białymstoku - Departament Finansów Miasta,340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Podlaski Urząd Wojewódzki w Białymstoku,https://www.gov.pl/web/uw-podlaski/tabela-oplat
+12.0,Pomorskie,OPŁATA ZA ZEZWOLENIE NA POBYT,31 1240 1268 1111 0010 3877 3935,Urząd Miejski w Gdańsku,340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Pomorski Urząd Wojewódzki w Gdańsku,https://wsc.gdansk.uw.gov.pl/pl/wskazowki/oplaty
+13.0,Śląskie,OPŁATA ZA ZEZWOLENIE NA POBYT,52 1020 2313 2672 0211 1111 1111,"Urząd Miasta Katowice
+ul. Młyńska 4 40-098 Katowice",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Śląski Urząd Wojewódzki w Katowicach,https://www.katowice.uw.gov.pl/biuro-obslugi-klienta/oplaty-na-konto-slaskiego-urzedu-wojewodzkiego
+14.0,Świętokrzyskie,OPŁATA ZA ZEZWOLENIE NA POBYT,38 1050 0099 6450 9000 0000 0000,Urząd Miasta Kielce,340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Świętokrzyski Urząd Wojewódzki w Kielcach,https://www.gov.pl/web/uw-swietokrzyski/oplaty3
+15.0,Warmińsko-Mazurskie,OPŁATA ZA ZEZWOLENIE NA POBYT,09 1030 1508 0000 0008 2310 0003,"Urząd Miasta Olsztyna
+Wydział Podatków i Opłat
+Plac Jana Pawła II 1
+10-101 Olsztyn",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Warmińsko-Mazurski Urząd Wojewódzki w Olsztynie,https://www.gov.pl/web/uw-warminsko-mazurski/oplaty
+16.0,Wielkopolskie,OPŁATA ZA ZEZWOLENIE NA POBYT,94 1020 4027 0000 1602 1262 0763,"Urząd Miasta Poznania
+Wydział Finansowy
+Oddział Dochodów Budżetowych
+ul. Libelta 16/20 61-706 Poznań",340.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Wielkopolski Urząd Wojewódzki w Poznaniu,https://migrant.poznan.uw.gov.pl/wskazowki/oplaty
+17.0,Zachodniopomorskie,OPŁATA ZA ZEZWOLENIE NA POBYT,20 1020 4795 0000 9302 0277 9429,Urząd Miasta Szczecin:,340.0,Za zezwolenie na pobyt i pracę dla {Імʼя Прізвище} ur. {дата народження},Zachodniopomorski Urząd Wojewódzki w Szczecinie,https://www.zachodniopomorskie.kas.gov.pl/zachodniopomorski-urzad-skarbowy-w-szczecinie/organizacja/numery-rachunkow-bankowych
+18.0,Dolnośląskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,82 1020 5226 0000 6102 0417 7895,"Gmina Wrocław,
+Wrocław, p. Nowy Targ 1-8,
+PKO Bank Polski S.A.",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Dolnośląski Urząd Wojewódzki we Wrocławiu,https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
+19.0,Kujawsko-Pomorskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,52 1240 6960 3892 1000 0000 0000,"Urząd Miasta Bydgoszczy
+Wydział Podatków i Opłat Lokalnych",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Kujawsko-Pomorski Urząd Wojewódzki w Bydgoszczy,https://cudzoziemiec.bydgoszcz.pl/oplaty/
+20.0,Lubelskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,95 1240 2092 9329 9200 0620 0000,"Urząd Miasta Lublin, 
+Wydział Podatków",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Lubelski Urząd Wojewódzki w Lublinie,https://cudzoziemcy.lublin.uw.gov.pl/pl/oplaty
+21.0,Lubuskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,44 1020 5402 0000 0302 0325 6575,"Urząd Miasta w Gorzowie Wielkopolski
+ul. Sikorskiego 3 - 4
+66-400 Gorzów Wielkopolski",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Lubuski Urząd Wojewódzki w Gorzowie Wielkopolskim,https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/oplaty-za-zalatwienie-sprawy-oraz-dane-do-przelewu
+22.0,Łódzkie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,50 1240 1037 1111 0011 0925 0073,Urząd Miasta Łodzi,440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Łódzki Urząd Wojewódzki w Łodzi,https://www.gov.pl/web/uw-lodzki/tabela-oplat
+23.0,Małopolskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,49 1020 2892 2276 3005 0000 0000,"Wydział Podatków i Opłat UMK Kraków, aleja Powstania Warszawskiego 10",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Małopolski Urząd Wojewódzki w Krakowie,https://infoopt.pl/oplaty/
+24.0,Mazowieckie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,21 1030 1508 0000 0005 5000 0070,"Urząd Miasta Stołecznego Warszawy
+ul. Obozowa 57, 01-161 Warszawa",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Mazowiecki Urząd Wojewódzki w Warszawie,https://migrant.wsc.mazowieckie.pl/pl/wskazowki/oplaty
+25.0,Opolskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,03 1160 2202 0000 0002 1515 3249,Urząd Miasta Opola,440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Opolski Urząd Wojewódzki w Opolu,https://cudzoziemcy.e-wojewoda.pl/wskazowki/oplaty
+26.0,Podkarpackie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,90 1240 6960 3851 0062 0000 0423,"Urząd Miasta Rzeszowa, Rzeszów ul. Rynek 1,",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Podkarpacki Urząd Wojewódzki w Rzeszowie,https://rzeszow.uw.gov.pl/dla-klienta/cudzoziemcy/aktualnosci
+27.0,Podlaskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,26 1240 5211 1111 0010 3553 3132,Urząd Miejski w Białymstoku - Departament Finansów Miasta,440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Podlaski Urząd Wojewódzki w Białymstoku,https://www.gov.pl/web/uw-podlaski/tabela-oplat
+28.0,Pomorskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,31 1240 1268 1111 0010 3877 3935,Urząd Miejski w Gdańsku,440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Pomorski Urząd Wojewódzki w Gdańsku,https://wsc.gdansk.uw.gov.pl/pl/wskazowki/oplaty
+29.0,Śląskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,52 1020 2313 2672 0211 1111 1111,"Urząd Miasta Katowice
+ul. Młyńska 4 40-098 Katowice",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Śląski Urząd Wojewódzki w Katowicach,https://www.katowice.uw.gov.pl/biuro-obslugi-klienta/oplaty-na-konto-slaskiego-urzedu-wojewodzkiego
+30.0,Świętokrzyskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,38 1050 0099 6450 9000 0000 0000,Urząd Miasta Kielce,440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Świętokrzyski Urząd Wojewódzki w Kielcach,https://www.gov.pl/web/uw-swietokrzyski/oplaty3
+31.0,Warmińsko-Mazurskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,09 1030 1508 0000 0008 2310 0003,"Urząd Miasta Olsztyna
+Wydział Podatków i Opłat
+Plac Jana Pawła II 1
+10-101 Olsztyn",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Warmińsko-Mazurski Urząd Wojewódzki w Olsztynie,https://www.gov.pl/web/uw-warminsko-mazurski/oplaty
+32.0,Wielkopolskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,94 1020 4027 0000 1602 1262 0763,"Urząd Miasta Poznania
+Wydział Finansowy
+Oddział Dochodów Budżetowych
+ul. Libelta 16/20 61-706 Poznań",440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Wielkopolski Urząd Wojewódzki w Poznaniu,https://migrant.poznan.uw.gov.pl/wskazowki/oplaty
+33.0,Zachodniopomorskie,OPŁATA ZA ZEZWOLENIE NA POBYT I PRACE,20 1020 4795 0000 9302 0277 9429,Urząd Miasta Szczecin:,440.0,Za zezwolenie na pobyt dla {Імʼя Прізвище} ur. {дата народження},Zachodniopomorski Urząd Wojewódzki w Szczecinie,https://www.zachodniopomorskie.kas.gov.pl/zachodniopomorski-urzad-skarbowy-w-szczecinie/organizacja/numery-rachunkow-bankowych
+34.0,Dolnośląskie,ZA PEŁNOMOCNICTWO,82 1020 5226 0000 6102 0417 7895,"Gmina Wrocław,
+Wrocław, p. Nowy Targ 1-8,
+PKO Bank Polski S.A.",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Dolnośląski Urząd Wojewódzki we Wrocławiu,https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
+35.0,Kujawsko-Pomorskie,ZA PEŁNOMOCNICTWO,52 1240 6960 3892 1000 0000 0000,"Urząd Miasta Bydgoszczy
+Wydział Podatków i Opłat Lokalnych",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Kujawsko-Pomorski Urząd Wojewódzki w Bydgoszczy,https://cudzoziemiec.bydgoszcz.pl/oplaty/
+36.0,Lubelskie,ZA PEŁNOMOCNICTWO,95 1240 2092 9329 9200 0620 0000,"Urząd Miasta Lublin, 
+Wydział Podatków",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Lubelski Urząd Wojewódzki w Lublinie,https://cudzoziemcy.lublin.uw.gov.pl/pl/oplaty
+37.0,Lubuskie,ZA PEŁNOMOCNICTWO,44 1020 5402 0000 0302 0325 6575,"Urząd Miasta w Gorzowie Wielkopolski
+ul. Sikorskiego 3 - 4
+66-400 Gorzów Wielkopolski",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Lubuski Urząd Wojewódzki w Gorzowie Wielkopolskim,https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/oplaty-za-zalatwienie-sprawy-oraz-dane-do-przelewu
+38.0,Łódzkie,ZA PEŁNOMOCNICTWO,50 1240 1037 1111 0011 0925 0073,Urząd Miasta Łodzi,17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Łódzki Urząd Wojewódzki w Łodzi,https://www.gov.pl/web/uw-lodzki/tabela-oplat
+39.0,Małopolskie,ZA PEŁNOMOCNICTWO,49 1020 2892 2276 3005 0000 0000,"Wydział Podatków i Opłat UMK Kraków, aleja Powstania Warszawskiego 10",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Małopolski Urząd Wojewódzki w Krakowie,https://infoopt.pl/oplaty/
+40.0,Mazowieckie,ZA PEŁNOMOCNICTWO,21 1030 1508 0000 0005 5000 0070,"Urząd Miasta Stołecznego Warszawy
+ul. Obozowa 57, 01-161 Warszawa",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Mazowiecki Urząd Wojewódzki w Warszawie,https://migrant.wsc.mazowieckie.pl/pl/wskazowki/oplaty
+41.0,Opolskie,ZA PEŁNOMOCNICTWO,03 1160 2202 0000 0002 1515 3249,Urząd Miasta Opola,17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Opolski Urząd Wojewódzki w Opolu,https://cudzoziemcy.e-wojewoda.pl/wskazowki/oplaty
+42.0,Podkarpackie,ZA PEŁNOMOCNICTWO,90 1240 6960 3851 0062 0000 0423,"Urząd Miasta Rzeszowa, Rzeszów ul. Rynek 1,",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Podkarpacki Urząd Wojewódzki w Rzeszowie,https://rzeszow.uw.gov.pl/dla-klienta/cudzoziemcy/aktualnosci
+43.0,Podlaskie,ZA PEŁNOMOCNICTWO,26 1240 5211 1111 0010 3553 3132,Urząd Miejski w Białymstoku - Departament Finansów Miasta,17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Podlaski Urząd Wojewódzki w Białymstoku,https://www.gov.pl/web/uw-podlaski/tabela-oplat
+44.0,Pomorskie,ZA PEŁNOMOCNICTWO,31 1240 1268 1111 0010 3877 3935,Urząd Miejski w Gdańsku,17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Pomorski Urząd Wojewódzki w Gdańsku,https://wsc.gdansk.uw.gov.pl/pl/wskazowki/oplaty
+45.0,Śląskie,ZA PEŁNOMOCNICTWO,52 1020 2313 2672 0211 1111 1111,"Urząd Miasta Katowice
+ul. Młyńska 4 40-098 Katowice",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Śląski Urząd Wojewódzki w Katowicach,https://www.katowice.uw.gov.pl/biuro-obslugi-klienta/oplaty-na-konto-slaskiego-urzedu-wojewodzkiego
+46.0,Świętokrzyskie,ZA PEŁNOMOCNICTWO,38 1050 0099 6450 9000 0000 0000,Urząd Miasta Kielce,17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Świętokrzyski Urząd Wojewódzki w Kielcach,https://www.gov.pl/web/uw-swietokrzyski/oplaty3
+47.0,Warmińsko-Mazurskie,ZA PEŁNOMOCNICTWO,09 1030 1508 0000 0008 2310 0003,"Urząd Miasta Olsztyna
+Wydział Podatków i Opłat
+Plac Jana Pawła II 1
+10-101 Olsztyn",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Warmińsko-Mazurski Urząd Wojewódzki w Olsztynie,https://www.gov.pl/web/uw-warminsko-mazurski/oplaty
+48.0,Wielkopolskie,ZA PEŁNOMOCNICTWO,94 1020 4027 0000 1602 1262 0763,"Urząd Miasta Poznania
+Wydział Finansowy
+Oddział Dochodów Budżetowych
+ul. Libelta 16/20 61-706 Poznań",17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Wielkopolski Urząd Wojewódzki w Poznaniu,https://migrant.poznan.uw.gov.pl/wskazowki/oplaty
+49.0,Zachodniopomorskie,ZA PEŁNOMOCNICTWO,20 1020 4795 0000 9302 0277 9429,Urząd Miasta Szczecin:,17.0,{Imię Nazwisko} OPŁATA ZA PEŁNOMOCNICTWO DLA {IMIĘ NAZWISKO PEŁNOMOCNIKA},Zachodniopomorski Urząd Wojewódzki w Szczecinie,https://www.zachodniopomorskie.kas.gov.pl/zachodniopomorski-urzad-skarbowy-w-szczecinie/organizacja/numery-rachunkow-bankowych
+50.0,Dolnośląskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,82 1020 5226 0000 6102 0417 7895,"Gmina Wrocław,
+Wrocław, p. Nowy Targ 1-8,
+PKO Bank Polski S.A.",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Dolnośląski Urząd Wojewódzki we Wrocławiu,https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
+51.0,Kujawsko-Pomorskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,52 1240 6960 3892 1000 0000 0000,"Urząd Miasta Bydgoszczy
+Wydział Podatków i Opłat Lokalnych",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Kujawsko-Pomorski Urząd Wojewódzki w Bydgoszczy,https://cudzoziemiec.bydgoszcz.pl/oplaty/
+52.0,Lubelskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,95 1240 2092 9329 9200 0620 0000,"Urząd Miasta Lublin, 
+Wydział Podatków",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Lubelski Urząd Wojewódzki w Lublinie,https://cudzoziemcy.lublin.uw.gov.pl/pl/oplaty
+53.0,Lubuskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,44 1020 5402 0000 0302 0325 6575,"Urząd Miasta w Gorzowie Wielkopolski
+ul. Sikorskiego 3 - 4
+66-400 Gorzów Wielkopolski",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Lubuski Urząd Wojewódzki w Gorzowie Wielkopolskim,https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/oplaty-za-zalatwienie-sprawy-oraz-dane-do-przelewu
+54.0,Łódzkie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,50 1240 1037 1111 0011 0925 0073,Urząd Miasta Łodzi,640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Łódzki Urząd Wojewódzki w Łodzi,https://www.gov.pl/web/uw-lodzki/tabela-oplat
+55.0,Małopolskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,49 1020 2892 2276 3005 0000 0000,"Wydział Podatków i Opłat UMK Kraków, aleja Powstania Warszawskiego 10",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Małopolski Urząd Wojewódzki w Krakowie,https://infoopt.pl/oplaty/
+56.0,Mazowieckie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,21 1030 1508 0000 0005 5000 0070,"Urząd Miasta Stołecznego Warszawy
+ul. Obozowa 57, 01-161 Warszawa",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Mazowiecki Urząd Wojewódzki w Warszawie,https://migrant.wsc.mazowieckie.pl/pl/wskazowki/oplaty
+57.0,Opolskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,03 1160 2202 0000 0002 1515 3249,Urząd Miasta Opola,640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Opolski Urząd Wojewódzki w Opolu,https://cudzoziemcy.e-wojewoda.pl/wskazowki/oplaty
+58.0,Podkarpackie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,90 1240 6960 3851 0062 0000 0423,"Urząd Miasta Rzeszowa, Rzeszów ul. Rynek 1,",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Podkarpacki Urząd Wojewódzki w Rzeszowie,https://rzeszow.uw.gov.pl/dla-klienta/cudzoziemcy/aktualnosci
+59.0,Podlaskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,26 1240 5211 1111 0010 3553 3132,Urząd Miejski w Białymstoku - Departament Finansów Miasta,640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Podlaski Urząd Wojewódzki w Białymstoku,https://www.gov.pl/web/uw-podlaski/tabela-oplat
+60.0,Pomorskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,31 1240 1268 1111 0010 3877 3935,Urząd Miejski w Gdańsku,640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Pomorski Urząd Wojewódzki w Gdańsku,https://wsc.gdansk.uw.gov.pl/pl/wskazowki/oplaty
+61.0,Śląskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,52 1020 2313 2672 0211 1111 1111,"Urząd Miasta Katowice
+ul. Młyńska 4 40-098 Katowice",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Śląski Urząd Wojewódzki w Katowicach,https://www.katowice.uw.gov.pl/biuro-obslugi-klienta/oplaty-na-konto-slaskiego-urzedu-wojewodzkiego
+62.0,Świętokrzyskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,38 1050 0099 6450 9000 0000 0000,Urząd Miasta Kielce,640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Świętokrzyski Urząd Wojewódzki w Kielcach,https://www.gov.pl/web/uw-swietokrzyski/oplaty3
+63.0,Warmińsko-Mazurskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,09 1030 1508 0000 0008 2310 0003,"Urząd Miasta Olsztyna
+Wydział Podatków i Opłat
+Plac Jana Pawła II 1
+10-101 Olsztyn",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Warmińsko-Mazurski Urząd Wojewódzki w Olsztynie,https://www.gov.pl/web/uw-warminsko-mazurski/oplaty
+64.0,Wielkopolskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,94 1020 4027 0000 1602 1262 0763,"Urząd Miasta Poznania
+Wydział Finansowy
+Oddział Dochodów Budżetowych
+ul. Libelta 16/20 61-706 Poznań",640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Wielkopolski Urząd Wojewódzki w Poznaniu,https://migrant.poznan.uw.gov.pl/wskazowki/oplaty
+65.0,Zachodniopomorskie,ZA ZEZWOLENIE REZYDENTA DŁUGOTERMINOWEGO UE,20 1020 4795 0000 9302 0277 9429,Urząd Miasta Szczecin:,640.0,Za zezwolenie na pobyt rezydenta długoterminowego UE dla {Імʼя Прізвище} ur. {дата народження},Zachodniopomorski Urząd Wojewódzki w Szczecinie,https://www.zachodniopomorskie.kas.gov.pl/zachodniopomorski-urzad-skarbowy-w-szczecinie/organizacja/numery-rachunkow-bankowych
+66.0,Dolnośląskie,Wydruk Karty Pobytu,41 1010 1674 0005 9222 3100 0000,"Dolnośląski Urząd Wojewódzki we Wrocławiu
+Wydział Finansów i Budżetu
+pl. Powstańców Warszawy 1, 50-153 Wrocław",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Dolnośląski Urząd Wojewódzki we Wrocławiu,https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
+67.0,Kujawsko-Pomorskie,Wydruk Karty Pobytu,56 1010 1078 0000 4222 3100 0000,"Kujawsko-Pomorski Urząd Wojewódzki w Bydgoszczy
+Biuro Finansowo-Inwestycyjne",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Kujawsko-Pomorski Urząd Wojewódzki w Bydgoszczy,https://cudzoziemiec.bydgoszcz.pl/oplaty/
+68.0,Lubelskie,Wydruk Karty Pobytu,67 1010 1339 0055 0022 3100 0000,"Lubelski Urząd Wojewódzki w Lublinie,
+Biuro Organizacji Kadr i Budżetu Urzędu",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Lubelski Urząd Wojewódzki w Lublinie,https://cudzoziemcy.lublin.uw.gov.pl/pl/oplaty
+69.0,Lubuskie,Wydruk Karty Pobytu,72 1010 1704 0023 5222 3100 0000,"Lubuski Urząd Wojewódzki
+ul. Jagiellończyka 8, 66-400 Gorzów Wielkopolski",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Lubuski Urząd Wojewódzki w Gorzowie Wielkopolskim,https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/oplaty-za-zalatwienie-sprawy-oraz-dane-do-przelewu
+70.0,Łódzkie,Wydruk Karty Pobytu,88 1010 1371 0097 0022 3100 0000,Łódzki Urząd Wojewódzki w Łodzi,100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Łódzki Urząd Wojewódzki w Łodzi,https://www.gov.pl/web/uw-lodzki/tabela-oplat
+71.0,Małopolskie,Wydruk Karty Pobytu,08 1010 1270 0051 2222 3100 0000,"Małopolski Urząd Wojewódzki w Krakowie, 
+ul. Przy Rondzie 6",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Małopolski Urząd Wojewódzki w Krakowie,https://infoopt.pl/oplaty/
+72.0,Mazowieckie,Wydruk Karty Pobytu,83 1010 1010 0137 1022 3100 0000,"Mazowiecki Urząd Wojewódzki
+Biuro Finansów Urzędu
+pl. Bankowy 3/5",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Mazowiecki Urząd Wojewódzki w Warszawie,https://migrant.wsc.mazowieckie.pl/pl/wskazowki/oplaty
+73.0,Opolskie,Wydruk Karty Pobytu,22 1010 1401 0006 9322 3100 0000,"Opolski Urząd Wojewódzki
+45-081 Opole, ul. Piastowska 14",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Opolski Urząd Wojewódzki w Opolu,https://cudzoziemcy.e-wojewoda.pl/wskazowki/oplaty
+74.0,Podkarpackie,Wydruk Karty Pobytu,74 1010 1528 0012 1222 3100 0000,"Podkarpacki Urzą Wojewódzkiw Rzeszowie, 
+Rzeszów, ul. Grunwaldzka 15,",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Podkarpacki Urząd Wojewódzki w Rzeszowie,https://rzeszow.uw.gov.pl/dla-klienta/cudzoziemcy/aktualnosci
+75.0,Podlaskie,Wydruk Karty Pobytu,94 1010 1049 0000 3922 3100 0000,Podlaski Urząd Wojewódzki w Białymstoku,100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Podlaski Urząd Wojewódzki w Białymstoku,https://www.gov.pl/web/uw-podlaski/tabela-oplat
+76.0,Pomorskie,Wydruk Karty Pobytu,07 1010 1140 0169 1322 3100 0000,Pomorski Urząd Wojewódzki w Gdańsku,100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Pomorski Urząd Wojewódzki w Gdańsku,https://wsc.gdansk.uw.gov.pl/pl/wskazowki/oplaty
+77.0,Śląskie,Wydruk Karty Pobytu,67 1010 1212 0053 4022 3100 0000,Śląski Urząd Wojewódzkiego,100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Śląski Urząd Wojewódzki w Katowicach,https://www.katowice.uw.gov.pl/biuro-obslugi-klienta/oplaty-na-konto-slaskiego-urzedu-wojewodzkiego
+78.0,Świętokrzyskie,Wydruk Karty Pobytu,67 1010 1238 0853 4222 3100 0000,Świętokrzyski Urząd Wojewódzki w Kielcach,100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Świętokrzyski Urząd Wojewódzki w Kielcach,https://www.gov.pl/web/uw-swietokrzyski/oplaty3
+79.0,Warmińsko-Mazurskie,Wydruk Karty Pobytu,31 1010 1397 0032 9022 3100 0000,"Warmińsko - Mazurski Urząd Wojewódzki w Olsztynie,
+Wydział Finansów i Kontroli
+Al. Marszałka Józefa Piłsudskiego 7/9
+10-575 Olsztyn",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Warmińsko-Mazurski Urząd Wojewódzki w Olsztynie,https://www.gov.pl/web/uw-warminsko-mazurski/oplaty
+80.0,Wielkopolskie,Wydruk Karty Pobytu,70 1010 1469 0000 3922 3100 0000,"Wielkopolski Urząd Wojewódzki
+Poznań, al. Niepodległości 16/18",100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Wielkopolski Urząd Wojewódzki w Poznaniu,https://migrant.poznan.uw.gov.pl/wskazowki/oplaty
+81.0,Zachodniopomorskie,Wydruk Karty Pobytu,66 1010 1599 0055 9722 3100 0000,ZACHODNIOPOMORSKI URZĄD WOJEWÓDZKI,100.0,Za wydanie Karty Pobytu dla {Imię Nazwisko},Zachodniopomorski Urząd Wojewódzki w Szczecinie,https://www.zachodniopomorskie.kas.gov.pl/zachodniopomorski-urzad-skarbowy-w-szczecinie/organizacja/numery-rachunkow-bankowych

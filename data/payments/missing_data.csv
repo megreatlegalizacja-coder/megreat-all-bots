@@ -1,0 +1,5 @@
+payment_type_id,label_ua,label_pl,default_amount_pln,reason,suggested_account_type
+pobyt_staly,Дозвіл на стале перебування,Zezwolenie na pobyt stały,640.0,Немає рядків у завантаженому файлі; треба додати/перевірити рахунок і джерело перед увімкненням у боті.,skarbowa
+obywatelstwo,Визнання громадянином Польщі,Uznanie za obywatela polskiego,1000.0,Немає рядків у завантаженому файлі; треба додати/перевірити рахунок і джерело перед увімкненням у боті.,skarbowa
+karta_cukr,Друк Карти CUKR,Wydanie karty pobytu CUKR,100.0,Немає рядків у завантаженому файлі; треба додати/перевірити рахунок і джерело перед увімкненням у боті.,karta
+karta_pobytu_50,Друк Карти Побиту 50%,Wydanie karty pobytu - ulga 50%,50.0,Немає рядків у завантаженому файлі; треба додати/перевірити рахунок і джерело перед увімкненням у боті.,karta

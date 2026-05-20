@@ -1,0 +1,43 @@
+{
+  "created_from": [
+    "cukr_bot_content.xlsm",
+    "oplaty_bot_google_sheets_normalized.xlsm",
+    "cukr_bot_database_template.xlsx"
+  ],
+  "files": [
+    "requirements.txt",
+    "runtime.txt",
+    ".gitignore",
+    "README.md",
+    "INSTRUKCJA_GITHUB_RENDER.md",
+    "scripts/import_excel_to_csv.py",
+    "scripts/validate_data.py",
+    "source/cukr_bot_content.xlsm",
+    "source/oplaty_bot_google_sheets_normalized.xlsm",
+    "source/cukr_bot_database_template.xlsx",
+    ".github/workflows/validate.yml",
+    "bots/shared/__init__.py",
+    "bots/shared/data_loader.py",
+    "bots/megreat_help_bot/bot.py",
+    "bots/karta_cukr_bot/bot.py",
+    "data/payments/voivodeships.csv",
+    "data/payments/payment_types.csv",
+    "data/payments/accounts.csv",
+    "data/payments/payment_routes.csv",
+    "data/payments/missing_data.csv",
+    "data/payments/source_flat_clean.csv",
+    "data/payments/payments_bundle.json",
+    "data/media/media_assets.csv",
+    "data/media/media_assets.json",
+    "data/bots/bots_config.json",
+    "data/redirects/bot_redirects.json",
+    "data/content/cukr/bot_texts.csv",
+    "data/content/cukr/bot_menus.csv",
+    "data/content/cukr/bot_buttons.csv",
+    "data/content/cukr/content_bundle.json",
+    "data/content/cukr/template_bot_texts.csv",
+    "data/content/cukr/template_bot_menus.csv",
+    "data/content/cukr/template_bot_buttons.csv",
+    "data/content/cukr/template_media_assets.csv"
+  ]
+}

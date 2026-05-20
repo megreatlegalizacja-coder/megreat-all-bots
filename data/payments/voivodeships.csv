@@ -1,0 +1,17 @@
+voivodeship_id,name_pl,name_ua,office_name,default_application_place,is_active,notes
+dolnoslaskie,Dolnośląskie,,Dolnośląski Urząd Wojewódzki we Wrocławiu,,True
+kujawsko_pomorskie,Kujawsko-Pomorskie,,Kujawsko-Pomorski Urząd Wojewódzki w Bydgoszczy,,True
+lodzkie,Łódzkie,,Łódzki Urząd Wojewódzki w Łodzi,,True
+lubelskie,Lubelskie,,Lubelski Urząd Wojewódzki w Lublinie,,True
+lubuskie,Lubuskie,,Lubuski Urząd Wojewódzki w Gorzowie Wielkopolskim,,True
+malopolskie,Małopolskie,,Małopolski Urząd Wojewódzki w Krakowie,,True
+mazowieckie,Mazowieckie,,Mazowiecki Urząd Wojewódzki w Warszawie,,True
+opolskie,Opolskie,,Opolski Urząd Wojewódzki w Opolu,,True
+podkarpackie,Podkarpackie,,Podkarpacki Urząd Wojewódzki w Rzeszowie,,True
+podlaskie,Podlaskie,,Podlaski Urząd Wojewódzki w Białymstoku,,True
+pomorskie,Pomorskie,,Pomorski Urząd Wojewódzki w Gdańsku,,True
+slaskie,Śląskie,,Śląski Urząd Wojewódzki w Katowicach,,True
+swietokrzyskie,Świętokrzyskie,,Świętokrzyski Urząd Wojewódzki w Kielcach,,True
+warminsko_mazurskie,Warmińsko-Mazurskie,,Warmińsko-Mazurski Urząd Wojewódzki w Olsztynie,,True
+wielkopolskie,Wielkopolskie,,Wielkopolski Urząd Wojewódzki w Poznaniu,,True
+zachodniopomorskie,Zachodniopomorskie,,Zachodniopomorski Urząd Wojewódzki w Szczecinie,,True

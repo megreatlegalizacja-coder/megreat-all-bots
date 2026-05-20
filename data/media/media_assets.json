@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Profil Zaufany",
+    "media_type": "screenshot",
+    "file_name": "pz_login.png",
+    "description": "Screen logowania PZ"
+  },
+  {
+    "section": "MOS",
+    "media_type": "screenshot",
+    "file_name": "mos_dashboard.png",
+    "description": "Panel główny MOS"
+  },
+  {
+    "section": "MOS",
+    "media_type": "video_youtube",
+    "file_name": "youtube_link",
+    "description": "Tutorial MOS"
+  },
+  {
+    "section": "Zdjęcie",
+    "media_type": "image",
+    "file_name": "good_photo.jpg",
+    "description": "Poprawne zdjęcie"
+  },
+  {
+    "section": "Zdjęcie",
+    "media_type": "image",
+    "file_name": "bad_photo.jpg",
+    "description": "Błędne zdjęcie"
+  },
+  {
+    "section": "Skanowanie",
+    "media_type": "screenshot",
+    "file_name": "ios_notes.png",
+    "description": "Skanowanie iOS"
+  },
+  {
+    "section": "Skanowanie",
+    "media_type": "screenshot",
+    "file_name": "google_drive.png",
+    "description": "Skanowanie Android"
+  }
+]

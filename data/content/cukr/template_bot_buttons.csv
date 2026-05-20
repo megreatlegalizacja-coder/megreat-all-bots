@@ -1,0 +1,9 @@
+menu_id,order,button_key,label_pl,label_ua,action,target_menu,content_key,payment_type_id,notes
+main,1,about,📘 O CUKR,📘 Про CUKR,menu,about
+main,2,requirements,📋 Wymagania,📋 Вимоги,menu,requirements
+main,3,documents,📄 Dokumenty,📄 Документи,menu,documents
+main,4,photo,📸 Zdjęcie,📸 Фото,menu,photo
+main,5,scans,📄 Skanowanie dokumentów,📄 Сканування документів,menu,scans
+main,6,payments,💳 Opłaty,💳 Оплати,menu,payments
+main,7,mos,🖥️ MOS krok po kroku,🖥️ MOS покроково,menu,mos
+payments,1,pay,💳 Chcę dokonać opłat,💳 Хочу оплатити,payment,,,cukr_all,Use old payment DB
