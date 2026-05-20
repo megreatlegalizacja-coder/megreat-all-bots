@@ -8,6 +8,8 @@ from telegram.constants import ParseMode
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, ContextTypes, filters
 from bots.shared.data_loader import load_content, text_value, load_redirects
 
+print(update.effective_chat.id)
+
 BOT_TOKEN = os.getenv("KARTA_CUKR_BOT_TOKEN") or os.getenv("BOT_TOKEN")
 NAMESPACE = "cukr"
 LANG_BUTTONS = {"🇵🇱 Polski": "pl", "🇺🇦 Українська": "ua"}
